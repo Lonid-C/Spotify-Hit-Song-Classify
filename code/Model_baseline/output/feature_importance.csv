@@ -1,0 +1,16 @@
+feature,importance
+instrumentalness,0.3533085
+acousticness,0.10504158
+danceability,0.0891352
+mode,0.07240363
+duration_ms,0.05794453
+energy,0.05741857
+speechiness,0.051689714
+loudness,0.03809957
+time_signature,0.036673646
+valence,0.036334027
+sections,0.02930944
+tempo,0.022440417
+key,0.01684248
+chorus_hit,0.016778262
+liveness,0.016580433
