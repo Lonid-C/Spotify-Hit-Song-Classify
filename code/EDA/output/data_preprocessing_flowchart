@@ -1,0 +1,28 @@
+digraph data_preprocessing {
+	fontname="Times New Roman" fontsize=12 rankdir=TB
+	A [label="Load Raw Data" fillcolor="#E8F1FF" shape=rectangle style="rounded,filled"]
+	B [label="1. Data Cleaning
+- Remove duplicates
+- Handle missing values
+- Fix data types" fillcolor="#DFF7DF" shape=rectangle style="rounded,filled"]
+	C [label="2. Outlier Detection & Treatment
+- IQR / Z-score
+- Winsorization
+- Log transform" fillcolor="#FFF4D6" shape=rectangle style="rounded,filled"]
+	D [label="3. Feature Transformation
+- Scaling
+- Encoding
+- Log1p" fillcolor="#FFE5EC" shape=rectangle style="rounded,filled"]
+	E [label="4. Feature Engineering
+- Remove multicollinearity
+- PCA
+- Interaction features" fillcolor="#E3DFFD" shape=rectangle style="rounded,filled"]
+	F [label="5. Final Dataset
+- Train–Test Split
+- Export df_p" fillcolor="#CCE5FF" shape=rectangle style="rounded,filled"]
+	A -> B
+	B -> C
+	C -> D
+	D -> E
+	E -> F
+}
